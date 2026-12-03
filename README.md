@@ -15,9 +15,9 @@ Chrome version 70 or later
 
 ## Setup
 
-Before you run, make sure:
-   No other chrome session is open,
-   Refer to the config.json to change the varibles based on your needs.
+Before you run, make sure that:
+-   No other chrome session is open,
+-   Refer to the config.json to change the varibles based on your needs.
 
 
 ## Use
