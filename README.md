@@ -2,6 +2,13 @@
 
 This open source program provides a seemingly remote interraction with edaplayground.com for thoese who don't want to open it manually through a browser everytime.
 
+## DEMO
+
+
+https://github.com/user-attachments/assets/cc742c26-a605-464e-9f97-45ac29b374d5
+
+
+---
 ## Requirements
 
 Chrome version 70 or later
