@@ -1,0 +1,9 @@
+{
+    "first_time" : "False",
+    "profile_dir" : "Profile 5",
+    "language" : "SystemVerilog/Verilog",
+    "simulator" :"Aldec Riviera Pro 2025.04",
+    "testbench_path" : "SystemVerilog/Lab3.2-svCode/testbench.sv",
+    "design_path" : "SystemVerilog/Lab3.2-svCode/design.sv",
+    "hexfile_path" : "SystemVerilog/Lab3.2-svCode/hexfile.dat"
+}
